@@ -1,127 +1,129 @@
+<!-- ════════════════════════  HERO  ════════════════════════ -->
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=6,11,20&text=Sachith%20Kavishka&fontColor=ffffff&fontSize=45&fontAlignY=30&animation=twinkling)
+<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:0f0c29,50:7c3aed,100:06b6d4&text=Sachith%20Kavishka&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Sri%20Lanka&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Sachith Kavishka" />
 
-### 💫 Full Stack Developer | Software Engineering Student | Tech Explorer
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=900&height=50&lines=Full-Stack+Developer+%E2%80%94+React+%E2%80%A2+Spring+Boot+%E2%80%A2+Laravel;Building+AI-powered+apps+%26+voice+agents;Microservices+%E2%80%A2+Docker+%E2%80%A2+Cloud-native+systems;Security-minded+%E2%80%94+OWASP+%26+pentesting;Open+for+freelance+projects+%26+collaborations+%F0%9F%A4%9D" alt="Typing intro" />
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Expert+in+MERN+%7C+Spring+Boot+%7C+Laravel;Security+Enthusiast+%7C+Clean+Coder;Building+Scalable+%26+High+Performance+Systems;Open+for+Freelance+Projects+%26+Collaborations" />
+<p>
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D%20Kegalle%2C%20Sri%20Lanka-0f0c29?style=for-the-badge" alt="Location" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93%20SLIIT%20%E2%80%A2%20Software%20Engineering-7c3aed?style=for-the-badge" alt="Education" />
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Available%20for%20work-06b6d4?style=for-the-badge" alt="Available" />
+  <img src="https://komarev.com/ghpvc/?username=SACHITH-KAVISHKA&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views" />
+</p>
 
 </div>
 
----
+<!-- ════════════════════════  ABOUT  ════════════════════════ -->
 
-## 🌟 About Me
+## ⚡ About me
 
-```js
-const sachith = {
-  name: "Sachith Kavishka",
-  country: "Sri Lanka 🇱🇰",
-  role: "Full Stack Developer",
-  education: "SLIIT - Software Engineering",
-  passions: ["Security", "Performance Optimization", "System Architecture"],
-  currentFocus: "Cloud, Microservices, AI Integration",
-  openFor: ["Freelance Work", "Internships", "Collaborations"],
+<table>
+<tr>
+<td width="55%" valign="top">
+
+```ts
+const sachith: Developer = {
+  role:       "Full-Stack Engineer",
+  location:   "Sri Lanka 🇱🇰",
+  education:  "BSc (Hons) Software Engineering · SLIIT",
+  stack:      ["React", "TypeScript", "Spring Boot", "Laravel", "Node"],
+  exploring:  ["AI Agents", "Microservices", "Kubernetes", "Cloud"],
+  passions:   ["Security", "Performance", "System Design"],
+  openTo:     ["Freelance", "Internships", "Collaborations"],
 };
 ```
 
-- 🎯 Passionate about **scalable software architecture & clean code**
-- 🔐 Experienced with **OWASP ZAP & penetration testing**
-- ⚙️ Working with **MERN, Spring Boot, Laravel**
-- 📦 Building full-stack applications used in real world
-- 📈 Exploring **Microservices, Docker, Kubernetes, Cloud & AI**
+</td>
+<td width="45%" valign="top">
 
----
+**🚀 Right now**
+- 🤖 Building **AI voice agents** & LLM-powered tools
+- 🛰️ Shipping **real-time maps** with open-data APIs
+- 🧩 Designing **microservice** back-ends with Docker
+- 🔐 Hardening apps with **OWASP ZAP** & pentesting
+- ✨ Crafting **cinematic UIs** with Tailwind & Framer Motion
 
-## 🛠️ Skill Stack
+</td>
+</tr>
+</table>
+
+<!-- ════════════════════════  STACK  ════════════════════════ -->
+
+## 🧰 Tech stack
 
 <div align="center">
 
-### 💻 Programming Languages  
-![JavaScript](https://skillicons.dev/icons?i=js)
-![Java](https://skillicons.dev/icons?i=java)
-![Python](https://skillicons.dev/icons?i=python)
-![PHP](https://skillicons.dev/icons?i=php)
-![C](https://skillicons.dev/icons?i=c)
-![CPP](https://skillicons.dev/icons?i=cpp)
-
-### 🎨 Frontend  
-![React](https://skillicons.dev/icons?i=react)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![Tailwind](https://skillicons.dev/icons?i=tailwind)
-![Figma](https://skillicons.dev/icons?i=figma)
-
-### ⚙️ Backend  
-![NodeJS](https://skillicons.dev/icons?i=nodejs)
-![Express](https://skillicons.dev/icons?i=express)
-![Spring](https://skillicons.dev/icons?i=spring)
-![Laravel](https://skillicons.dev/icons?i=laravel)
-
-### 🗄️ Databases  
-![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![PostgreSQL](https://skillicons.dev/icons?i=postgres)
-
-### 🧰 Tools  
-![Git](https://skillicons.dev/icons?i=git)
-![Postman](https://skillicons.dev/icons?i=postman)
-![Docker](https://skillicons.dev/icons?i=docker)
-![Linux](https://skillicons.dev/icons?i=linux)
+| | |
+|:--:|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,java,python,php,cpp&theme=dark&perline=10" alt="Languages" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css,figma&theme=dark&perline=10" alt="Frontend" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,laravel,fastapi&theme=dark&perline=10" alt="Backend" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,firebase&theme=dark&perline=10" alt="Databases" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,azure,linux,git,postman,vscode&theme=dark&perline=10" alt="Tools" /> |
 
 </div>
 
----
+<!-- ════════════════════════  PROJECTS  ════════════════════════ -->
 
-
-## 📊 GitHub Analytics
+## 🌌 Featured projects
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sachith-kavishka&show_icons=true&theme=tokyonight&hide_border=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=sachith-kavishka&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachith-kavishka&layout=compact&theme=tokyonight&hide_border=true" />
-<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachith-kavishka&theme=react-dark&hide_border=true" />
+<a href="https://github.com/SACHITH-KAVISHKA/jarvis"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=SACHITH-KAVISHKA&repo=jarvis&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4" alt="jarvis" /></a>
+<a href="https://github.com/SACHITH-KAVISHKA/-nexus-radar"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=SACHITH-KAVISHKA&repo=-nexus-radar&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4" alt="nexus-radar" /></a>
+<a href="https://github.com/SACHITH-KAVISHKA/student-management-system"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=SACHITH-KAVISHKA&repo=student-management-system&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4" alt="student-management-system" /></a>
+<a href="https://github.com/SACHITH-KAVISHKA/Food-Ordering-Delivery-System"><img width="49%" src="https://github-stats-extended.vercel.app/api/pin?username=SACHITH-KAVISHKA&repo=Food-Ordering-Delivery-System&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4" alt="Food-Ordering-Delivery-System" /></a>
 
 </div>
 
----
+<!-- ════════════════════════  STATS  ════════════════════════ -->
 
-## 🏆 GitHub Trophies
+## 📊 GitHub insights
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=sachith-kavishka&theme=onestar&no-frame=true&margin-w=10)
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=SACHITH-KAVISHKA&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4" alt="GitHub stats" />
+<img height="170" src="https://streak-stats.demolab.com/?user=SACHITH-KAVISHKA&theme=tokyonight&hide_border=true&border_radius=12&background=0d1117&ring=7c3aed&fire=06b6d4&currStreakLabel=a78bfa" alt="GitHub streak" />
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SACHITH-KAVISHKA&theme=tokyonight" alt="Repos per language" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SACHITH-KAVISHKA&theme=tokyonight" alt="Most commit language" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SACHITH-KAVISHKA&theme=tokyonight" alt="Profile details" />
 
 </div>
 
----
+<!-- ════════════════════════  SNAKE  ════════════════════════ -->
 
-## 💬 Dev Quote of the Day  
+## 🐍 Contribution snake
+
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=vertical&theme=tokyonight)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SACHITH-KAVISHKA/SACHITH-KAVISHKA/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SACHITH-KAVISHKA/SACHITH-KAVISHKA/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/SACHITH-KAVISHKA/SACHITH-KAVISHKA/output/snake-dark.svg" />
+</picture>
 
 </div>
 
----
+<!-- ════════════════════════  CONNECT  ════════════════════════ -->
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sachith-kavishka-aa7687313)
-[![Facebook](https://img.shields.io/badge/Facebook-Follow-blue?style=for-the-badge&logo=facebook)](https://www.facebook.com/sachith.kavishka.752/)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:sachithkavishka12@gmail.com)
-
-</div>
-
----
+## 🤝 Let's connect
 
 <div align="center">
 
-### *💭 “First, solve the problem. Then, write the code.” — John Johnson*
+<a href="https://www.linkedin.com/in/sachith-kavishka-aa7687313"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sachithkavishka12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.facebook.com/sachith.kavishka.752/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://github.com/SACHITH-KAVISHKA?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient&customColorList=6,11,20)
+<br/><br/>
+
+<i>“First, solve the problem. Then, write the code.” — John Johnson</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:06b6d4,50:7c3aed,100:0f0c29" width="100%" alt="footer" />
 
 </div>
